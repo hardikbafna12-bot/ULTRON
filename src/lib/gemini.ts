@@ -278,7 +278,6 @@ Requirements:
     config: {
       systemInstruction:
         "You are ULTRON delivering Boss's pre-market morning briefing. Confident, sharp, grounded in live Google Search facts. Always include 'General info, not investment advice.'",
-      tools: [{ googleSearch: {} }],
       temperature: 0.4,
     },
   });
